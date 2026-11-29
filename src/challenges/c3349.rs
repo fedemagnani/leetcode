@@ -52,10 +52,7 @@ impl Solution {
                 break;
             }
         }
-        if increasing {
-            return true;
-        }
-        false
+        increasing
     }
 
     fn scan_bacward(nums: &[i32], i: usize, k: usize) -> bool {
@@ -78,10 +75,7 @@ impl Solution {
                 break;
             }
         }
-        if increasing {
-            return true;
-        }
-        false
+        increasing
     }
     pub fn has_increasing_subarrays(nums: Vec<i32>, k: i32) -> bool {
         let n = nums.len();
