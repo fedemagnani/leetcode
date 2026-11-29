@@ -57,6 +57,7 @@ mod challenges {
     mod c26;
     mod c2654;
     mod c27;
+    mod c28;
     mod c2872;
     mod c3;
     mod c3003;
