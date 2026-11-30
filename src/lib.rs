@@ -84,6 +84,7 @@ mod challenges {
     mod c3433;
     mod c3461;
     mod c3494;
+    mod c35;
     mod c3512;
     mod c3531;
     mod c3539;
