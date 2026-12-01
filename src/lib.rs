@@ -101,6 +101,7 @@ mod challenges {
     mod c417;
     mod c474;
     mod c5;
+    mod c58;
     mod c6;
     mod c61;
     mod c7;
