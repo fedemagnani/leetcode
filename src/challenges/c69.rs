@@ -24,6 +24,33 @@ use super::Solution;
 
 impl Solution {
     pub fn my_sqrt(x: i32) -> i32 {
+        if x == 0 || x == 1 {
+            return x;
+        }
+
+        // the goal is to find `r` such that f(r) = r^2 - x ==0.
+        // this could be interpreted as the first order condition of the minimization of 1/3 * r^3 - rx
+        // so we can apply a solver to minimize this function
+
+        // we can pick the newton method, where the updater rule is r_{t+1} = r - f'/f''
+        // where f' = r^2 -x and f'' = 2r
+        // this means that the next iterate is r_{t+1} = r - (r^2 -x)/2r = [2r^2 - r^2 + x]/2r = (r^2 + x)/2r = r/2 + x/2r = (r+[x/r])/2
+
+        let x = x as u64;
+        let mut r = x;
+        loop {
+            // we peek the next iterate, to see if we are overshooting
+            let next = (r + (x / r)) / 2;
+
+            // in the path, the next iterate should always be decreasing from the starting point, so if it is non-decreasing it means that we reached the floor
+            if next >= r {
+                return r as i32;
+            }
+            r = next
+        }
+    }
+
+    pub fn my_sqrt_binary_search(x: i32) -> i32 {
         // we could binary search the value such that, squared, remains below the input
 
         if x == 0 || x == 1 {
