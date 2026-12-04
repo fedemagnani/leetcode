@@ -113,6 +113,7 @@ mod challenges {
     mod c757;
     mod c778;
     mod c8;
+    mod c83;
     mod c9;
     mod c976;
 }
