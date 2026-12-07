@@ -40,7 +40,7 @@ use std::collections::VecDeque;
 use super::Solution;
 
 impl Solution {
-    pub fn merge(nums1: &mut Vec<i32>, m: i32, nums2: &mut Vec<i32>, n: i32) {
+    pub fn merge(nums1: &mut Vec<i32>, m: i32, nums2: &mut [i32], n: i32) {
         let mut deque_a =
             VecDeque::from(nums1.iter().cloned().take(m as usize).collect::<Vec<_>>());
         let mut deque_b =
