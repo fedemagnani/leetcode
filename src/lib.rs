@@ -8,6 +8,7 @@ mod challenges {
     mod c1;
     mod c10;
     mod c100;
+    mod c101;
     mod c1015;
     mod c1018;
     mod c1039;
