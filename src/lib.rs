@@ -21,6 +21,7 @@ mod challenges {
     mod c118;
     mod c119;
     mod c12;
+    mod c121;
     mod c1249;
     mod c1262;
     mod c13;
