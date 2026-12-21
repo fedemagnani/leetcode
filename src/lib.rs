@@ -30,6 +30,7 @@ mod challenges {
     mod c14;
     mod c1437;
     mod c144;
+    mod c145;
     mod c1488;
     mod c15;
     mod c1513;
