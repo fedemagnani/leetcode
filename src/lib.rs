@@ -45,6 +45,7 @@ mod challenges {
     mod c1611;
     mod c1625;
     mod c168;
+    mod c169;
     mod c17;
     mod c1716;
     mod c1925;
